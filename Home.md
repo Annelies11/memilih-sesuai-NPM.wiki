@@ -1,0 +1,2 @@
+Welcome to the memilih-sesuai-NPM wiki!
+Ini adalah program yang receh sebenarnya tapi tidak keren. Karena rasanya biasa saja tidak ada tantangan di sini. Setelah ini akan saya coba program yang agak berat yaitu Merge Sorting. Apakah aku bisa? kita lihat nanti. 
